@@ -65,6 +65,18 @@ Developed an athlete performance analytics application to explore workload, reco
 - Analyzed athlete workload and recovery indicators.
 - Developed data visualization and reporting capabilities.
 
+### 🌌 [Beyond Earth – NASA Exoplanet Exploratory Data Analysis](https://github.com/A-n-e-e-s-h/NASA-Exoplanet-EDA)
+
+**Technologies:** Python | Pandas | NumPy | Matplotlib | Seaborn | Jupyter Notebook
+
+Conducted an end-to-end exploratory data analysis of 6,150 exoplanets to uncover planetary characteristics, discovery trends, stellar relationships and potential habitability indicators.
+
+- Performed data cleaning, missing-value analysis and IQR-based outlier detection.
+- Applied feature engineering to expand the dataset from 31 to 36 variables.
+- Conducted univariate, bivariate and multivariate analysis using descriptive statistics and correlation techniques.
+- Developed 22 analytical visualisations to identify patterns, relationships and historical discovery trends.
+- Documented key findings, analytical limitations and reproducible data analysis workflows.
+
 ### 🍎 [Fruit Classifier – Fruit Classification & Nutrition Analysis](https://github.com/A-n-e-e-s-h/Fruit-Classifier)
 
 **Technologies:** Python | Flask | TensorFlow | Keras | MobileNetV2
